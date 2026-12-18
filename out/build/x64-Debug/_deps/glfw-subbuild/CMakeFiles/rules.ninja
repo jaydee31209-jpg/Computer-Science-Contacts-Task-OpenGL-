@@ -23,7 +23,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\aaron\Documents\OpenGlProjects\openGlTemplate\out\build\x64-Debug\_deps\glfw-subbuild -BC:\Users\aaron\Documents\OpenGlProjects\openGlTemplate\out\build\x64-Debug\_deps\glfw-subbuild
+  command = "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -S"C:\Users\aaron\Documents\Computer Science A-level\Projects\Computer-Science-Contacts-Task-OpenGL-\out\build\x64-Debug\_deps\glfw-subbuild" -B"C:\Users\aaron\Documents\Computer Science A-level\Projects\Computer-Science-Contacts-Task-OpenGL-\out\build\x64-Debug\_deps\glfw-subbuild"
   description = Re-running CMake...
   generator = 1
 

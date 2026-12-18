@@ -1,7 +1,7 @@
-prefix=C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/install/x64-Debug
+prefix=C:/Users/aaron/Documents/Computer Science A-level/Projects/Computer-Science-Contacts-Task-OpenGL-/out/install/x64-debug
 exec_prefix=${prefix}
-includedir=C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/install/x64-Debug/include
-libdir=C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/install/x64-Debug/lib
+includedir=C:/Users/aaron/Documents/Computer Science A-level/Projects/Computer-Science-Contacts-Task-OpenGL-/out/install/x64-debug/include
+libdir=C:/Users/aaron/Documents/Computer Science A-level/Projects/Computer-Science-Contacts-Task-OpenGL-/out/install/x64-debug/lib
 
 Name: GLFW
 Description: A multi-platform library for OpenGL, window and input
