@@ -22,7 +22,7 @@ find_package(OpenGL REQUIRED)
 add_executable(openGlTemplate
 	src/main.cpp
 	src/glad.c
-)
+ "src/WindowClass/Window.cpp" "src/WindowClass/Window.h")
 
 target_include_directories(openGlTemplate PRIVATE include)
 target_compile_definitions(openGlTemplate PRIVATE GLFW_INCLUDE_NONE)
