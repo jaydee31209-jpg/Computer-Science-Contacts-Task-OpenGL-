@@ -1,0 +1,21 @@
+# ninja log v7
+16	155	8193127633398030	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	99fbbd19b7a14895
+16	155	8193127633398030	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	99fbbd19b7a14895
+167	9074	8193127722707636	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	87b0356728f46be
+167	9074	8193127722707636	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	87b0356728f46be
+9075	9428	8193127722818186	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	2d27e3092eae1dcb
+9075	9428	8193127722818186	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	2d27e3092eae1dcb
+9429	9512	8193127727088869	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	f1d39c7dcc01cabd
+9429	9512	8193127727088869	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	f1d39c7dcc01cabd
+9513	9600	8193127727978171	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	3a334fbeae792d86
+9513	9600	8193127727978171	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	3a334fbeae792d86
+9600	9683	8193127728811005	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	c6042b0ee8cf54b6
+9600	9683	8193127728811005	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	c6042b0ee8cf54b6
+9684	9769	8193127729679486	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	3805989a6b16c889
+9684	9769	8193127729679486	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	3805989a6b16c889
+9770	9867	8193127730650350	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	cf1f85f6f0be0ef2
+9770	9867	8193127730650350	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	cf1f85f6f0be0ef2
+9868	9982	8193127731801745	CMakeFiles/glfw-populate-complete	f329ba63f31ab0c9
+9868	9982	8193127731801745	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	f329ba63f31ab0c9
+9868	9982	8193127731801745	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	f329ba63f31ab0c9
+9868	9982	8193127731801745	C:/Users/aaron/Documents/OpenGlProjects/openGlTemplate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	f329ba63f31ab0c9
