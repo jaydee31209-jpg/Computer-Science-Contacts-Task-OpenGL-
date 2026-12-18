@@ -26,6 +26,7 @@ x86/
 
 # CMake
 build/
+out/
 cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
