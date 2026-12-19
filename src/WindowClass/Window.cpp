@@ -1,5 +1,7 @@
 #include "Window.h"
 
+std::vector<WindowInput*> Window::inputs;
+
 Window::Window(GLuint width, GLuint height, std::string name) {
     //setting up GLAD
     glfwInit();
@@ -38,6 +40,7 @@ void Window::Use() {
 }
 
 void Window::SwapBuffer() {
+    ProcessInputs();
     glfwSwapBuffers(window);
     glfwPollEvents();
 }
@@ -51,6 +54,24 @@ Window::~Window() {
     glfwTerminate();
 }
 
+void Window::AddInput(WindowInput* input) {
+    inputs.push_back(input);
+}
+
+void Window::ProcessInputs() {
+
+    for (int i = 0; i < inputs.size(); i++) {
+
+        WindowInput* input = inputs.at(i);
+
+        bool currentlyHeld =
+            glfwGetKey(window, input->key) == GLFW_PRESS;
+
+        input->pressed = currentlyHeld && !input->held;
+        input->released = !currentlyHeld && input->held;
+        input->held = currentlyHeld;
+    }
+}
 
 
 

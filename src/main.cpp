@@ -1,33 +1,31 @@
 #include <iostream>
 #include "WindowClass/Window.h"
 
-
 int main()
 {
     Window window(800, 600, "WindowName");
     window.Use();
 
-    //main loop
-    while (!window.ShouldClose()){
+    WindowInput testInput(GLFW_KEY_SPACE);
 
-        //TODO: Process inputs
-        //processInput(window);
+    while (!window.ShouldClose()) {
+
+
+        if (testInput.pressed) {
+            std::cout << "Space bar pressed" << std::endl;
+        }
+        if (testInput.held) {
+            std::cout << "Space bar held" << std::endl;
+
+        }
+        if (testInput.released) {
+            std::cout << "Space bar released" << std::endl;
+        }
+
         window.SwapBuffer();
     }
 
-    
     return 0;
 }
 
-
-//input handle
-void processInput(GLFWwindow* window)
-{
-    //makes alt+F4 (or cmd+F4 - could be wrong tho) work on linux
-    if (glfwGetKey(window, GLFW_KEY_LEFT_ALT) == GLFW_PRESS) {
-        if (glfwGetKey(window, GLFW_KEY_F4) == GLFW_PRESS) {
-            glfwSetWindowShouldClose(window, GLFW_TRUE);
-        }
-    }
-        
-}
+     

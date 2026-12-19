@@ -82,6 +82,17 @@ build CMakeFiles\openGlTemplate.dir\src\WindowClass\Window.cpp.obj: CXX_COMPILER
   TARGET_PDB = openGlTemplate.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\openGlTemplate.dir
 
+build CMakeFiles\openGlTemplate.dir\src\WindowClass\Input\Input.cpp.obj: CXX_COMPILER__openGlTemplate_unscanned_Debug C$:\Users\aaron\Documents\Computer$ Science$ A-level\Projects\Computer-Science-Contacts-Task-OpenGL-\src\WindowClass\Input\Input.cpp || cmake_object_order_depends_target_openGlTemplate
+  CONFIG = Debug
+  DEFINES = -DGLFW_INCLUDE_NONE
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
+  INCLUDES = -I"C:\Users\aaron\Documents\Computer Science A-level\Projects\Computer-Science-Contacts-Task-OpenGL-\include" -I"C:\Users\aaron\Documents\Computer Science A-level\Projects\Computer-Science-Contacts-Task-OpenGL-\out\build\x64-Debug\_deps\glfw-src\include"
+  OBJECT_DIR = CMakeFiles\openGlTemplate.dir
+  OBJECT_FILE_DIR = CMakeFiles\openGlTemplate.dir\src\WindowClass\Input
+  TARGET_COMPILE_PDB = CMakeFiles\openGlTemplate.dir\
+  TARGET_PDB = openGlTemplate.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\openGlTemplate.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target openGlTemplate
@@ -90,7 +101,7 @@ build CMakeFiles\openGlTemplate.dir\src\WindowClass\Window.cpp.obj: CXX_COMPILER
 #############################################
 # Link the executable openGlTemplate.exe
 
-build openGlTemplate.exe: CXX_EXECUTABLE_LINKER__openGlTemplate_Debug CMakeFiles\openGlTemplate.dir\src\main.cpp.obj CMakeFiles\openGlTemplate.dir\src\glad.c.obj CMakeFiles\openGlTemplate.dir\src\WindowClass\Window.cpp.obj | _deps\glfw-build\src\glfw3.lib || _deps\glfw-build\src\glfw3.lib
+build openGlTemplate.exe: CXX_EXECUTABLE_LINKER__openGlTemplate_Debug CMakeFiles\openGlTemplate.dir\src\main.cpp.obj CMakeFiles\openGlTemplate.dir\src\glad.c.obj CMakeFiles\openGlTemplate.dir\src\WindowClass\Window.cpp.obj CMakeFiles\openGlTemplate.dir\src\WindowClass\Input\Input.cpp.obj | _deps\glfw-build\src\glfw3.lib || _deps\glfw-build\src\glfw3.lib
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
