@@ -13,6 +13,7 @@ public:
 	Window(GLuint width, GLuint height, std::string name);
 	void Use();
 	void SwapBuffer();
+	void Close();
 	bool ShouldClose();
 	~Window();
 

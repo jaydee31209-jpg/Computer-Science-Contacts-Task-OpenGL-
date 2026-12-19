@@ -31,6 +31,9 @@ Window::Window(GLuint width, GLuint height, std::string name) {
 
 }
 
+void Window::Close() {
+    glfwSetWindowShouldClose(window, GL_TRUE);
+}
 bool Window::ShouldClose() {
     return glfwWindowShouldClose(window);
 }

@@ -22,7 +22,7 @@ find_package(OpenGL REQUIRED)
 add_executable(openGlTemplate
 	src/main.cpp
 	src/glad.c
- "src/WindowClass/Window.cpp" "src/WindowClass/Window.h" "src/WindowClass/Input/Input.h" "src/WindowClass/Input/Input.cpp")
+ "src/WindowClass/Window.cpp" "src/WindowClass/Window.h" "src/WindowClass/Input/Input.h" "src/WindowClass/Input/Input.cpp" "src/VAO Class/VAO.h" "src/VAO Class/VAO.cpp")
 
 target_include_directories(openGlTemplate PRIVATE include)
 target_compile_definitions(openGlTemplate PRIVATE GLFW_INCLUDE_NONE)
